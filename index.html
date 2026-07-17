@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Product Requirements Document</title>
+
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+
+body{
+
+    background:#f1f5f9;
+    padding:40px;
+
+}
+
+
+.container{
+
+    max-width:1200px;
+    margin:auto;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+
+}
+
+
+
+h1{
+
+    text-align:center;
+    color:#7c3aed;
+    font-size:42px;
+    margin-bottom:10px;
+
+}
+
+
+
+.subtitle{
+
+    text-align:center;
+    color:#555;
+    margin-bottom:35px;
+
+}
+
+
+
+.header{
+
+    background:#7c3aed;
+    color:white;
+    padding:30px;
+    border-radius:12px;
+    margin-bottom:30px;
+
+}
+
+
+
+.card{
+
+    background:#f8fafc;
+    padding:25px;
+    margin-bottom:25px;
+    border-radius:12px;
+    border-left:6px solid #7c3aed;
+
+}
+
+
+
+.card h2{
+
+    color:#7c3aed;
+    margin-bottom:15px;
+
+}
+
+
+
+li{
+
+    margin:10px;
+    color:#555;
+
+}
+
+
+
+.user{
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+
+}
+
+
+
+.box{
+
+    background:#ede9fe;
+    padding:20px;
+    border-radius:10px;
+
+}
+
+
+
+.box h3{
+
+    color:#6d28d9;
+
+}
+
+
+
+
+table{
+
+    width:100%;
+    border-collapse:collapse;
+
+}
+
+
+
+th{
+
+    background:#7c3aed;
+    color:white;
+    padding:12px;
+
+}
+
+
+
+td{
+
+    padding:12px;
+    border:1px solid #ddd;
+
+}
+
+
+
+
+.kpi{
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+
+}
+
+
+.kpi-box{
+
+    background:#ddd6fe;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+
+}
+
+
+
+.number{
+
+    font-size:30px;
+    font-weight:bold;
+    color:#7c3aed;
+
+}
+
+
+
+
+
+.wireframe{
+
+    background:#111827;
+    padding:25px;
+    border-radius:12px;
+    color:white;
+
+}
+
+
+
+.mobile{
+
+    width:300px;
+    margin:auto;
+    background:white;
+    color:black;
+    padding:20px;
+    border-radius:20px;
+
+}
+
+
+
+.screen{
+
+    background:#ede9fe;
+    padding:15px;
+    margin:10px;
+    border-radius:8px;
+    text-align:center;
+
+}
+
+
+
+footer{
+
+    text-align:center;
+    margin-top:30px;
+    color:#777;
+
+}
+
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+<div class="container">
+
+
+
+<h1>
+Product Requirements Document (PRD)
+</h1>
+
+
+<p class="subtitle">
+SkillCraft Technology - Task 04
+</p>
+
+
+
+
+
+<div class="header">
+
+<h2>
+Feature: Dark Mode for Mobile News App
+</h2>
+
+<p>
+Complete product requirement specification for implementing dark mode.
+</p>
+
+</div>
+
+
+
+
+
+
+
+<div class="card">
+
+<h2>
+1. Feature Purpose
+</h2>
+
+
+<p>
+Dark Mode allows users to switch between light and dark themes.
+The feature improves reading comfort, reduces eye strain,
+and provides better accessibility in low-light environments.
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="card">
+
+<h2>
+2. User Stories
+</h2>
+
+
+<div class="user">
+
+
+<div class="box">
+
+<h3>
+User Story 1
+</h3>
+
+<p>
+As a reader, I want dark mode so that I can comfortably read news at night.
+</p>
+
+</div>
+
+
+
+<div class="box">
+
+<h3>
+User Story 2
+</h3>
+
+<p>
+As a user, I want theme settings so that I can personalize my app experience.
+</p>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="card">
+
+<h2>
+3. Functional Requirements
+</h2>
+
+
+<table>
+
+
+<tr>
+
+<th>
+ID
+</th>
+
+<th>
+Requirement
+</th>
+
+<th>
+Priority
+</th>
+
+</tr>
+
+
+
+<tr>
+
+<td>
+FR01
+</td>
+
+<td>
+User can enable or disable dark mode.
+</td>
+
+<td>
+High
+</td>
+
+</tr>
+
+
+
+
+<tr>
+
+<td>
+FR02
+</td>
+
+<td>
+App remembers user's selected theme.
+</td>
+
+<td>
+High
+</td>
+
+</tr>
+
+
+
+<tr>
+
+<td>
+FR03
+</td>
+
+<td>
+All text and images adjust automatically.
+</td>
+
+<td>
+Medium
+</td>
+
+</tr>
+
+
+</table>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="card">
+
+<h2>
+4. Success Metrics (KPIs)
+</h2>
+
+
+
+<div class="kpi">
+
+
+<div class="kpi-box">
+
+<h3>
+Usage
+</h3>
+
+<div class="number">
+70%
+</div>
+
+<p>
+Users adopting dark mode
+</p>
+
+</div>
+
+
+
+
+<div class="kpi-box">
+
+<h3>
+Retention
+</h3>
+
+<div class="number">
+20%
+</div>
+
+<p>
+Increase in users
+</p>
+
+</div>
+
+
+
+
+<div class="kpi-box">
+
+<h3>
+Rating
+</h3>
+
+<div class="number">
+4.5
+</div>
+
+<p>
+App satisfaction
+</p>
+
+</div>
+
+
+
+
+<div class="kpi-box">
+
+<h3>
+Errors
+</h3>
+
+<div class="number">
+-30%
+</div>
+
+<p>
+UI complaints
+</p>
+
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="card">
+
+<h2>
+5. Basic Wireframe
+</h2>
+
+
+
+<div class="wireframe">
+
+
+
+<div class="mobile">
+
+
+<h3>
+News App
+</h3>
+
+
+
+<div class="screen">
+☰ Menu
+</div>
+
+
+
+<div class="screen">
+Latest News Article
+</div>
+
+
+
+<div class="screen">
+Dark Mode Toggle
+<br>
+🌙 ON / OFF
+</div>
+
+
+
+<div class="screen">
+Settings
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="card">
+
+
+<h2>
+6. Implementation Notes
+</h2>
+
+
+<ul>
+
+<li>
+Follow accessibility contrast standards.
+</li>
+
+<li>
+Provide smooth theme transition.
+</li>
+
+<li>
+Save user preference locally.
+</li>
+
+<li>
+Test readability on different devices.
+</li>
+
+
+</ul>
+
+
+</div>
+
+
+
+
+
+
+
+<footer>
+
+Product Requirements Document | SkillCraft Technology
+
+</footer>
+
+
+
+</div>
+
+
+</body>
+
+
+</html>
